@@ -98,7 +98,8 @@ git submodule update --init -- \
 | WT9234-TINY | `wt9234` | `idf.py -B build-wt9234 -D PCSX_BOARD=wt9234 build` |
 | OSPTEK P4C5 | `osptek_p4c5` | `idf.py -B build-p4c5 -D PCSX_BOARD=osptek_p4c5 build` |
 | Waveshare 7B | `waveshare_p4_7b` | `idf.py -B build-7b -D PCSX_BOARD=waveshare_p4_7b build` |
-| Guition JC1060P470 | `guition_jc1060p470` | `idf.py -B build-jc1060 -D PCSX_BOARD=guition_jc1060p470 build` |
+| Guition JC1060P470 V2 (experimental) | `guition_jc1060p470` | `idf.py -B build-jc1060 -D PCSX_BOARD=guition_jc1060p470 build` |
+| Guition JC1060P470 V3 | `guition_jc1060p470` | [V3 build instructions](boards/guition_jc1060p470/README.md) |
 
 - Flash with `idf.py -B BUILD_DIR -p PORT flash`.
 - Board notes: [OSPTEK P4C5](boards/osptek_p4c5/README.md),
