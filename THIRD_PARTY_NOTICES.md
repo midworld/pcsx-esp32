@@ -121,6 +121,11 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
   follow Waveshare's board description in
   [waveshare_boards](https://github.com/waveshareteam/waveshare_boards)
   (Apache-2.0) (Waveshare 7B).
+- `boards/guition_jc1060p470/jc1060_panel.c`: JD9165 initialization commands
+  from Guition's `lcd_init_v2.h`, MIT, Copyright (c) 2026 Guition-JC.
+  See `boards/guition_jc1060p470/LICENSE.guition-jd9165`.
+  The panel reset and initial MADCTL follow Espressif's
+  `esp_lcd_jd9165` 2.0.2 (Apache-2.0).
 
 ## ESP-IDF, registry packages and toolchain
 
